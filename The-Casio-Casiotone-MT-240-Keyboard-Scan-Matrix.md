@@ -1,4 +1,10 @@
-The 49-key Casiotone MT-240 has a 9 x 6 matrix interface. I numbered these wires, "1 through 15," as viewed left-to-right from the back of the keybed pcb. The table below represents my decision to call the lowest key on the keyboard, "C3," or, MIDI note 48.
+The 49-key Casiotone MT-240 has a 9 x 6 matrix interface. I numbered these wires, "1 through 15," as viewed left-to-right from the back of the keybed pcb.
+
+![1-9 (orange), 10-15 (white)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk_6ZRA2x1x4O1uzkkVS0KpGYRJPbSziCyQlcOdOgJrmCKUvbnsQDBquZGASOKvJiVt6ZtcfnpooVKU4fZy4lGrzo3aGVvyDrnJ3bLd3L1ilGwxAvK2ibftmKegtr1TM6hurqqo5FI55ZNCMwjzey9MW4wwERahvzp0ysproZzpx3PvnUnoMqvvWYo1g/s3890/IMG_20220906_002656722~2.jpg)
+
+![Closer view of MT-240 keyboard wires](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpGP-feNJjB0aoQDZLVEIGzuWRfYHpZRS-DZGVqGCxYIdo1QwJV9NpFIhyqnxnvdimlf9PqSLY8eZhCrXoo0i43pKelDKPorNwCaM6u5fQpo0S9WBr4UAOUhRfx6PnH-FXS5v8RMFszrf1f3QJEsgzHebED5NwQtGbE8xzOhOFcF6LbPKn4EO6kW1AWw/s4000/IMG_20220906_002725305~2.jpg)
+
+The table below represents my decision to call the lowest key on the keyboard, "C3," or, MIDI note 48.
 
 | | **10** | **11** | **12** | **13** | **14** | **15** |
 | --- |--- |--- |--- |--- |--- |--- |
