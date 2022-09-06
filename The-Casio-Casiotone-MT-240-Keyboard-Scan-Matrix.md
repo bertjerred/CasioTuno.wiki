@@ -1,4 +1,4 @@
-The 49-key Casiotone MT-240 has a 9 x 6 matrix interface. I numbered these wires, "1 through 15," as viewed left-to-right from the back of the keybed pcb.
+The 49-key Casiotone MT-240 has a 9 x 6 matrix interface. I numbered these wires, "1 through 15," as viewed left-to-right from the back of the keybed pcb (1-9 are orange in photos below; 10-15 white).
 
 ![1-9 (orange), 10-15 (white)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk_6ZRA2x1x4O1uzkkVS0KpGYRJPbSziCyQlcOdOgJrmCKUvbnsQDBquZGASOKvJiVt6ZtcfnpooVKU4fZy4lGrzo3aGVvyDrnJ3bLd3L1ilGwxAvK2ibftmKegtr1TM6hurqqo5FI55ZNCMwjzey9MW4wwERahvzp0ysproZzpx3PvnUnoMqvvWYo1g/s3890/IMG_20220906_002656722~2.jpg)
 
